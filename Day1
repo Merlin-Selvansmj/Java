@@ -1,0 +1,89 @@
+1.Even and Odd num 
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        if (n % 2 == 0) {
+            System.out.println("Even");
+        } else {
+            System.out.println("Odd");
+        }
+    }
+}
+2.PositiveNegative
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num = sc.nextInt();
+
+        if (num > 0) {
+            System.out.println("Positive");
+        } else if (num < 0) {
+            System.out.println("Negative");
+        } else {
+            System.out.println("Zero");
+        }
+    }
+3.Voting Eligibility
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int age = sc.nextInt();
+
+        if (age >= 18) {
+            System.out.println("Eligible to Vote");
+        } else {
+            System.out.println("Not Eligible to Vote");
+        }
+    }
+}
+4.Employee Eligibility
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int att = sc.nextInt();
+        int sales = sc.nextInt();
+        int rating = sc.nextInt();
+
+        if (att >= 85 && (sales > 30000 || rating >= 5)) {
+            System.out.println("Eligible");
+        } else {
+            System.out.println("Not Eligible");
+        }
+    }
+}
+5.Placement Eligibility
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int java = sc.nextInt();
+        int python = sc.nextInt();
+        int apz = sc.nextInt();
+        int comm = sc.nextInt();
+
+        if (java >= 60 && python >= 50 && (apz >= 40 || comm >= 70)) {
+            System.out.println("Eligible");
+        } else {
+            System.out.println("Not Eligible");
+        }
+    }
+}
+
+
+}
