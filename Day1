@@ -14,6 +14,7 @@ public class Main {
         }
     }
 }
+
 2.PositiveNegative
 import java.util.Scanner;
 
@@ -32,6 +33,7 @@ public class Main {
         }
     }
 }
+
 3.Voting Eligibility
 import java.util.Scanner;
 
@@ -48,6 +50,7 @@ public class Main {
         }
     }
 }
+
 4.Employee Eligibility
 import java.util.Scanner;
 
@@ -66,6 +69,7 @@ public class Main {
         }
     }
 }
+
 5.Placement Eligibility
 import java.util.Scanner;
 
@@ -83,6 +87,8 @@ public class Main {
         } else {
             System.out.println("Not Eligible");
         }
+}
+}
 
 6.Greatest of Three Numbers
 import java.util.*;
@@ -132,14 +138,41 @@ class Main{
             System.out.println("Not Divide by both number");
         }
 }
-}            
-            
-            
-            
+}   
 
-
-    }
+9.Check Divisibility
+import java.util.*;
+class Main{
+    public static void main (String []args){
+        Scanner sc = new Scanner (System.in);
+        int a =sc.nextInt();
+        if(a%5==0 && a%11==0){
+            System.out.println ("Divisible by both ");
+        }else if( a%5==0){
+            System.out.println("Divide by 5 only");
+        }else if(a%11==0){
+            System.out.println("Divide by 11 only");
+        }else{
+            System.out.println("Not Divide by both number");
+        }
 }
-
-
 }
+            
+            
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
