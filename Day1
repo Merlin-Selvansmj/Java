@@ -83,6 +83,61 @@ public class Main {
         } else {
             System.out.println("Not Eligible");
         }
+
+6.Greatest of Three Numbers
+import java.util.*;
+class Main{
+    public static void main (String []args){
+        Scanner sc = new Scanner (System.in);
+        int a =sc.nextInt();
+        int b = sc.nextInt();
+        int c=sc.nextInt();
+        if(a>=b && a>=c){
+            System.out.println(a + "is largest");
+        }else if( b>=c && b>=a){
+            System.out.println(b + "is largest");
+        }else{
+            System.out.println(c + "is largest");
+        }
+    }
+}
+
+7.Leap year or not
+import java.util.*;
+class Main{
+    public static void main (String []args){
+        Scanner sc = new Scanner (System.in);
+        int a =sc.nextInt();
+        if (a % 400 == 0 || (a % 4 == 0 && a % 100 != 0)){
+            System.out.println("Leap year");
+        }else{
+            System.out.println("Not a leap year");
+        }
+}
+}
+
+8.Check Divisibility
+import java.util.*;
+class Main{
+    public static void main (String []args){
+        Scanner sc = new Scanner (System.in);
+        int a =sc.nextInt();
+        if(a%5==0 && a%11==0){
+            System.out.println ("Divisible by both ");
+        }else if( a%5==0){
+            System.out.println("Divide by 5 only");
+        }else if(a%11==0){
+            System.out.println("Divide by 11 only");
+        }else{
+            System.out.println("Not Divide by both number");
+        }
+}
+}            
+            
+            
+            
+
+
     }
 }
 
