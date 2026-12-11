@@ -157,8 +157,33 @@ class Main{
         }
 }
 }
-            
-            
+
+10.Find and print the last digit
+  import java.util.*;
+class Main{
+    public static void main (String []args){
+        Scanner sc = new Scanner (System.in);
+        int a =sc.nextInt();
+         a=a%10;
+        System.out.println(a);
+    }
+}
+
+11.Count the Number of Digits
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        int count = 0;
+        while (num > 0) {
+            count++;
+            num = num / 10;
+        }
+        System.out.println(count);
+    }
+}
+
             
 
 
