@@ -49,4 +49,142 @@ class Main{
                  System.out.println(max);           
         }
 }
-3. La
+4.Smallest element
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int arr[] = new int[5];
+
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        int min = arr[0];
+
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] < min) {
+                min = arr[i];
+            }
+        }
+
+        System.out.println("Smallest = " + min);
+    }
+}
+5.Average of elements
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int arr[] = new int[5];
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        int sum = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            sum = sum + arr[i];
+        }
+
+        double avg = (double) sum / arr.length;
+        System.out.println("Sum = " + sum);
+        System.out.println("Average = " + avg);
+    }
+}
+6.Count even and odd numbers
+import java.util.Scanner;
+class Main{
+    public static void main(String []args){
+        Scanner sc= new Scanner(System.in);
+
+        int arr[]= new int[5];
+        int  e_count =0;
+        int o_count=0;
+
+        for (int i=0;i<arr.length;i++)
+            arr[i] = sc.nextInt();
+
+        for (int i=0;i<arr.length;i++){
+            if (arr[i]%2==0){
+                e_count=e_count+1;
+            }else{
+                o_count=o_count+1;
+            }
+        }
+
+        System.out.println ( "Even Num:" + e_count);
+        System.out.println("Odd Num:"+ o_count);
+    }
+}
+7.Search for an Element
+import java.util.Scanner;
+class Main{
+    public static void main(String [] args){
+        Scanner sc= new Scanner(System.in);
+        int arr[]= new int[5];
+        int target=sc.nextInt();
+        for (int i =0;i<arr.length;i++)
+            arr[i]=sc.nextInt();
+        for(int i=0;i<arr.length;i++){
+           if (arr[i]==target){
+               System.out.println("Found");
+               return;
+           }
+        }  
+         System.out.println ("Not found");       
+    }
+}
+8.Count Occurrences
+import java.util.Scanner;
+class Main{
+    public static void main(String [] args){
+        Scanner sc= new Scanner(System.in);
+        int arr[]= new int[5];
+        int count =0;
+        for (int i =0;i<arr.length;i++)
+            arr[i]=sc.nextInt();
+          int target=sc.nextInt();
+        for(int i=0;i<arr.length;i++){
+           if (arr[i]==target){
+               count++;
+           }
+        }
+        System.out.println("Count:" +count);
+                   }     
+    }
+9.Reverse Array
+import java.util.Scanner;
+class Main{
+    public static void main(String [] args){
+        Scanner sc= new Scanner(System.in);
+        int arr[]= new int[5];
+        for (int i =0;i<arr.length;i++)
+            arr[i]=sc.nextInt();
+        for (int i=arr.length-1;i>=0;i--)
+        System.out.print(arr[i]);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
